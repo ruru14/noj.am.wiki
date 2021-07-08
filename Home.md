@@ -1,1 +1,75 @@
-Welcome to the noj.am wiki!
+# References
+
+나중에 보고 참고하는 용도로, 각 문제를 풀 때 사용한 방법을 간략히 기술
+
+***
+
+1259 : 펠린드롬수 (https://www.acmicpc.net/problem/1259)
+
+문제 내용 : 입력받은 숫자가 뒤집어도 똑같은가?
+
+입력받은 문자열 (문제에서는 정수)을 쪼갤 필요가 있을 때
+
+***
+
+1260 : DFS와 BFS (https://www.acmicpc.net/problem/1260)
+
+문제 내용 : 그래프가 주어지고 (가중치X) DFS와 BFS로 탐색한 결과를 출력하기
+
+Queue를 이용한 BFS 구현
+
+Stack을 이용한 DFS 구현
+
+재귀호출을 이용한 DFS 구현
+
+인접리스트 사용
+
+***
+
+1463 : 1로 만들기 (https://www.acmicpc.net/problem/1463)
+
+문제 내용 : 주어진 숫자를 주어진 규칙에 따라 1로 만드는 최소의 방법
+
+DP문제 : 재귀호출 (feat. 메모이제이션)
+
+***
+
+1759 : 최단경로 (https://www.acmicpc.net/problem/1753)
+
+문제 내용 : 유향 그래프 (가중치O)가 주어졌을 때, 최단경로 구하기)
+
+다익스트라 사용
+
+***
+
+1920 : 수 찾기 (https://www.acmicpc.net/problem/1920)
+
+문제 내용 : 주어진 리스트에서 특정 값 찾기
+
+이분 탐색 이용
+
+***
+
+2775 : 부녀회장이 될 테야 (https://www.acmicpc.net/problem/2775)
+
+문제 내용 : 규칙을 찾아서 입력에 맞는 정답을 출력
+
+파스칼의 삼각형 : https://www.acmicpc.net/board/view/52302
+
+***
+
+9663 : N-Queen (https://www.acmicpc.net/problem/9663)
+
+문제 내용 : N × N인 체스판 위에 퀸 N개를 서로 공격할 수 없게 놓기
+
+백트래킹 이용
+
+***
+
+14889 : 스타트와 링크 (https://www.acmicpc.net/problem/14889)
+
+문제 내용 : 주어진 값들을 적절하게 배분하여, 차이가 최소한이 되는 두 묶음을 만들기
+
+Combination 이용
+
+***
