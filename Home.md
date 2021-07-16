@@ -64,6 +64,15 @@ DP문제 : 재귀호출 (feat. 메모이제이션)
 
 백트래킹 이용
 
+
+***
+
+12813 : 이진수 연산 (https://www.acmicpc.net/problem/12813)
+
+문제 내용 : 두 이진수 (10만 비트)에 대한 비트 연산 수행 (&, |, ^, ~)
+
+C++ STL <bitset> 이용
+
 ***
 
 14889 : 스타트와 링크 (https://www.acmicpc.net/problem/14889)
