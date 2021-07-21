@@ -41,6 +41,17 @@ Stack을 이용한 DFS 구현
 
 DP문제 : 재귀호출 (feat. 메모이제이션)
 
+
+***
+
+1654 : 랜선 자르기 (https://www.acmicpc.net/problem/1654)
+
+2805 : 나무 자르기 (https://www.acmicpc.net/problem/2805)
+
+문제 내용 : 주어진 값들을 M으로 잘라서 (or 나눠서) 목표하는 값이 되는 M 찾기
+
+이분 탐색 이용
+
 ***
 
 1759 : 최단경로 (https://www.acmicpc.net/problem/1753)
