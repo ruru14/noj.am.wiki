@@ -54,7 +54,7 @@ DP문제 : 재귀호출 (feat. 메모이제이션)
 
 ***
 
-1759 : 최단경로 (https://www.acmicpc.net/problem/1753)
+1753 : 최단경로 (https://www.acmicpc.net/problem/1753)
 
 문제 내용 : 유향 그래프 (가중치O)가 주어졌을 때, 최단경로 구하기)
 
