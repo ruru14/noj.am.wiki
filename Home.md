@@ -102,3 +102,11 @@ C++ STL `bitset` 이용
 Combination 이용
 
 ***
+
+15829 : Hashing (https://www.acmicpc.net/problem/15829)
+
+문제 내용 : 주어진 문자열(영소문자)을 해싱하기 (해싱 알고리즘 제공)
+
+해싱 알고리즘 참고 / 모듈로 연산 참고
+
+***
