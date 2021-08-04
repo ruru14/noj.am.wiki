@@ -35,6 +35,14 @@ Stack을 이용한 DFS 구현
 
 ***
 
+1406 : 에디터 (https://www.acmicpc.net/problem/1406)
+
+문제 내용 : 주어진 문자열에 대한 간단한 편집기능 만들기
+
+문자열 버퍼, C++ STL iterator 활용
+
+***
+
 1463 : 1로 만들기 (https://www.acmicpc.net/problem/1463)
 
 문제 내용 : 주어진 숫자를 주어진 규칙에 따라 1로 만드는 최소의 방법
