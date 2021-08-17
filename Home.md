@@ -127,6 +127,15 @@ DP문제 : 점화식 이용
 
 백트래킹 이용
 
+***
+
+1927 : 최소 힙 (https://www.acmicpc.net/problem/1927)
+
+11279 : 최대 힙 (https://www.acmicpc.net/problem/11279)
+
+문제 내용 : 최소 힙, 최대 힙 구현하기
+
+최소 힙, 최대 힙 구현
 
 ***
 
