@@ -88,6 +88,17 @@ DP문제 : 재귀호출 (feat. 메모이제이션)
 
 Fenwick Tree 사용
 
+
+***
+
+10999 : 구간 합 구하기 2 (https://www.acmicpc.net/problem/10999)
+
+16975 : 수열과 쿼리 21 (https://www.acmicpc.net/problem/16975)
+
+문제 내용 : 지속적으로 수정되는 수열에 대한 점 값 (16975), 구간 합 (10999) 구하기
+
+Fenwick Tree에 대한 Lazy Propagation 사용
+
 ***
 
 2108 : 통계학 (https://www.acmicpc.net/problem/2108)
